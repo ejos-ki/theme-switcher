@@ -28,7 +28,7 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <ThemeProvider attribute="class" defaultTheme="device" enableSystem> {children}  </ThemeProvider>
+        <ThemeProvider attribute="class" defaultTheme="system" enableSystem> {children}  </ThemeProvider>
       </body>
     </html>
   );
