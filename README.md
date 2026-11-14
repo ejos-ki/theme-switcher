@@ -1,5 +1,5 @@
 # Theme Switcher 
-
+ 
 A modern, responsive theme switcher for Next.js applications with support for dark mode, light mode, and automatic system preference detection.
 
 ## Features
